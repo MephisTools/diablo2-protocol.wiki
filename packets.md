@@ -1,5 +1,5 @@
 Client -> Server
-Code: Select all
+```
 Number   Size   Effect:            Usage:
 ----------------------------------------------------------------------------
 01   5   Walk            01 [WORD x] [WORD y]
@@ -113,11 +113,11 @@ Number   Size   Effect:            Usage:
 6d  13  Ping           6d [DWORD Tickcount] [DWORD Delay] [DWORD WardenResponse or 00000000]
 6e  --   Unknown/Unused            --------------
 6f   --   Unknown/Unused            --------------
-
+```
 
 Server -> Client
 please note that these packets are compressed. see heroin_glands under heroin/compression.cpp for an example on how to decompress.
-Code: Select all
+```
 Number   Size   Effect:            Usage:
 ----------------------------------------------------------------------------
 00   1   Game Loading      00
@@ -302,3 +302,4 @@ b1    53   <Unknown>                      ---------
 b2    *    <Unknown>                      ---------
 b3    5   IP Ban?                      b3 [DWORD Param?]
 b4    *   <Unknown>                       ---------
+```
