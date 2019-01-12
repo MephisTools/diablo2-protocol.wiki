@@ -1,0 +1,23 @@
+Client, bot, servers, libraries : 
+
+servers: 
+
+* https://github.com/eezstreet/OpenD2
+* https://github.com/pvpgn/d2gs
+
+launcher : 
+* https://github.com/killerbonzai/BlueVex2
+
+
+bots : 
+* https://github.com/dkuwahara/OmegaBot
+* 
+
+libraries : 
+* https://github.com/epicvrvs/heroin_glands
+
+docs : 
+* http://www.blizzhackers.cc/viewtopic.php?t=406445
+* https://bnetdocs.org/packet/245
+* https://d2mods.info/forum/viewtopic.php?t=62821
+
