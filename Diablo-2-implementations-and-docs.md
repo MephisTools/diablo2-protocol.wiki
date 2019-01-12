@@ -11,7 +11,8 @@ launcher :
 
 bots : 
 * https://github.com/dkuwahara/OmegaBot
-* 
+* https://github.com/noah-/d2bs
+* https://github.com/kolton/d2bot-with-kolbot
 
 libraries : 
 * https://github.com/epicvrvs/heroin_glands
