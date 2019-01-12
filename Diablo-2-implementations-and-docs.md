@@ -13,6 +13,7 @@ bots :
 * https://github.com/dkuwahara/OmegaBot
 * https://github.com/noah-/d2bs
 * https://github.com/kolton/d2bot-with-kolbot
+* https://github.com/louis030195/D2Etal_PoD
 
 libraries : 
 * https://github.com/epicvrvs/heroin_glands
