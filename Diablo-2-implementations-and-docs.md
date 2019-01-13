@@ -11,9 +11,6 @@ launcher :
 
 bots : 
 * https://github.com/dkuwahara/OmegaBot
-* https://github.com/noah-/d2bs
-* https://github.com/kolton/d2bot-with-kolbot
-* https://github.com/louis030195/D2Etal_PoD
 
 libraries : 
 * https://github.com/epicvrvs/heroin_glands
@@ -22,4 +19,10 @@ docs :
 * http://www.blizzhackers.cc/viewtopic.php?t=406445
 * https://bnetdocs.org/packet/245
 * https://d2mods.info/forum/viewtopic.php?t=62821
+
+
+injector bots : 
+* https://github.com/noah-/d2bs
+* https://github.com/kolton/d2bot-with-kolbot
+* https://github.com/louis030195/D2Etal_PoD
 
