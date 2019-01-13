@@ -14,6 +14,7 @@ bots :
 
 libraries : 
 * https://github.com/epicvrvs/heroin_glands
+* https://github.com/Mewgood/qqbot
 
 docs : 
 * http://www.blizzhackers.cc/viewtopic.php?t=406445
