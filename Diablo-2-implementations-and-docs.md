@@ -20,6 +20,7 @@ docs :
 * http://www.blizzhackers.cc/viewtopic.php?t=406445
 * https://bnetdocs.org/packet/245
 * https://d2mods.info/forum/viewtopic.php?t=62821
+* https://d2mods.info/forum/viewtopic.php?t=34455
 
 
 injector bots : 
