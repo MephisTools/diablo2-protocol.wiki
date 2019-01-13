@@ -11,6 +11,7 @@ launcher :
 
 bots : 
 * https://github.com/dkuwahara/OmegaBot
+* https://github.com/lord2800/BNetSharp
 
 libraries : 
 * https://github.com/epicvrvs/heroin_glands
