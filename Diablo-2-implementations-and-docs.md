@@ -23,6 +23,7 @@ docs :
 
 
 injector bots : 
+* https://github.com/thohell/D2HackIt
 * https://github.com/noah-/d2bs
 * https://github.com/kolton/d2bot-with-kolbot
 * https://github.com/louis030195/D2Etal_PoD
