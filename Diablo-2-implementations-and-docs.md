@@ -6,7 +6,7 @@ servers:
 * https://github.com/pvpgn/d2gs
 
 launcher : 
-* https://github.com/killerbonzai/BlueVex2
+* https://github.com/killerbonzai/BlueVex2 -> https://github.com/killerbonzai/BlueVex2/blob/18293f2489189c740ab0be8d3f6ca36c03f9b4d5/D2Packets/Packet/D2Packet.cs
 
 
 bots : 
