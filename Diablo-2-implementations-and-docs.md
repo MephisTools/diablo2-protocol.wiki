@@ -30,3 +30,5 @@ injector bots :
 * https://github.com/kolton/d2bot-with-kolbot
 * https://github.com/louis030195/D2Etal_PoD
 
+maphack : 
+ * https://github.com/underbent/slashdiablo-maphack
