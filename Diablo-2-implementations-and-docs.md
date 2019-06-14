@@ -1,3 +1,7 @@
+Diablo 2 files
+ * http://cdn.pvpgn.pro/diablo2/
+ * http://198.98.51.238:8080/public/
+
 Client, bot, servers, libraries : 
 
 servers: 
