@@ -1,1 +1,1 @@
-Welcome to the PathOfBot wiki!
+# Welcome to diablo2-protocol !
